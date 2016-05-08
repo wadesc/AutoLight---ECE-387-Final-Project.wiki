@@ -4,4 +4,4 @@
 * [Assembly](https://github.com/wadesc/AutoLight---ECE-387-Final-Project/wiki/Assembly)
 * [Demo](https://github.com/wadesc/AutoLight---ECE-387-Final-Project/wiki/Demo)
 * [Added Value](https://github.com/wadesc/AutoLight---ECE-387-Final-Project/wiki/Added-Value)
-* [Limitations](https://github.com/wadesc/AutoLight---ECE-387-Final-Project/wiki/Limitations)
+* [Issues](https://github.com/wadesc/AutoLight---ECE-387-Final-Project/wiki/Issues)
