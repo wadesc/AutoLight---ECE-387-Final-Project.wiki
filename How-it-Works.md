@@ -13,11 +13,17 @@ Custom voice commands are created using the EasyVR Commander software that is av
 ![](http://i.imgur.com/wJvab2C.png)
 
 Using this software, commands can be created and a basic Arduino code template can be generated to handle the commands. The Arduino is connected and the mode jumper must be in PC mode. There are five types of commands:
+
 1. Trigger - command used to start the recognition process. The built-in trigger word is "robot", but one custom trigger word can be created.
+
 2. Group - user-defined speaker dependent commands.
+
 3. Password - up to five vocal passwords that use Speech Verification technology.
+
 4. Wordset - built-in set of speaker independent commands.
+
 5. Grammar - custom speaker independent commands.
+
 The recognition function operates on a single group at a time, so users need to group together all the commands that they want to be able to use at the same time. EasyVR Commander reads back all user-defined commands and groups when it connects to the module, and they are stored in the module's non-volatile memory.
 
 # Communication
