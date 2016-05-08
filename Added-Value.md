@@ -7,7 +7,7 @@ The CdS photoresistor has a resistance that varies with light intensity. In orde
 
 ![](http://i.imgur.com/UTVGKCl.png?1) 
 
-I chose the value of R1 to be between the lowest and highest resistances the photoresistor reaches. This assures there is a large variation in the voltage when light intensity changes, and I can use that variation to make the light turn on when the light in the surrounding environment is below a certain level. V1 is connected to analog pin A0 of the Arduino and the analogRead() function is used to read in the voltage. V1 varies from 0V to 5V depending on light intensity, but through A/D conversion, the voltage is converted to an integer between 0 and 1023. Therefore the voltage has to be calculated in the code. The code that makes the light work with the photoresistor's voltage is shown below.
+I chose the value of R1 to be between the lowest and highest resistances the photoresistor reaches. This assures there is a large variation in the voltage when light intensity changes, and I can use that variation to make the light turn on when the light in the surrounding environment is below a certain level. V1 is connected to analog pin A0 of the Arduino and the analogRead() function is used to read in the voltage. V1 varies from 0V to 5V depending on light intensity, but through A/D conversion, the voltage is converted to an integer between 0 and 1023. Therefore the voltage has to be calculated in the code. I used the Serial.println() function so I could see the voltage values through the serial monitor. The code that makes the light work with the photoresistor's voltage is shown below.
 
 ![](http://i.imgur.com/c9S9Nu3.png)
 
