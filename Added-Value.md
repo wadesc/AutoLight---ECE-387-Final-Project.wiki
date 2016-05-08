@@ -1,5 +1,5 @@
 # Features I Added
-For this project, I had to create custom voice commands using the EasyVR Commander software. I created two commands: one to turn the lights on and one to turn them off. I trained the commands twice to improve recognition accuracy. Once the commands were created, I used the software to generate an Arduino sketch that I could put my action code into to make my system operate as desired. The code I added is shown below.
+For this project, I had to create custom voice commands using the EasyVR Commander software. I created two commands: one to turn the lights on and one to turn them off. I trained the commands twice to improve recognition accuracy. Once the commands were created, I used the software to generate an Arduino sketch that I could put my action code into to make my system operate as desired. Pin 8 of the Arduino is setup to be an output pin, and the digitalWrite() function is used to operate the LED. The code I added is shown below.
 
 ![](http://i.imgur.com/vfybbkY.png?1)
 
