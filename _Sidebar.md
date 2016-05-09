@@ -5,3 +5,4 @@
 * [Demo](https://github.com/wadesc/AutoLight---ECE-387-Final-Project/wiki/Demo)
 * [Added Value](https://github.com/wadesc/AutoLight---ECE-387-Final-Project/wiki/Added-Value)
 * [Issues](https://github.com/wadesc/AutoLight---ECE-387-Final-Project/wiki/Issues)
+* [References](https://github.com/wadesc/AutoLight---ECE-387-Final-Project/wiki/References)
